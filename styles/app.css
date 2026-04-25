@@ -1,0 +1,173 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+  list-style: none;
+}
+
+body {
+  font-family: 'Roboto', sans-serif;
+}
+
+.container {
+  max-width: 1300px;
+  margin: 0 auto;
+  position: relative;
+  height: 100vh;
+}
+
+.logo-img {
+  height: 25px;
+}
+
+nav {
+  height: 60px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav-list {
+  display: flex;
+  gap: 10px;
+}
+
+header {
+  margin-bottom: 50px;
+}
+
+a {
+  display: inline-block;
+}
+
+a:link, a:hover, a:active, a:visited {
+  color: #495057;
+}
+
+.logo-container {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.name {
+  font-size: 25px;
+  font-weight: bold;
+}
+
+.btn {
+  font-size: 16px;
+  padding: 10px 20px;
+  border-radius: 8px;
+}
+
+.btn-primary {
+  border: 1px solid #495057;
+}
+
+.hero-section {
+  display: flex;
+  align-items: center;
+}
+
+.hero-h1 {
+  line-height: 1.5;
+  margin-bottom: 10px;
+}
+
+.hero-h2 {
+  margin-bottom: 5px;
+}
+
+.hero-paragraph {
+  line-height: 1.5;
+  margin-bottom: 10px;
+}
+
+.heart-icon {
+  width: 15px;
+}
+
+footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: absolute;
+  width: 100%;
+  bottom: 5px;
+}
+
+.social-media-icons {
+  width: 24px;
+  margin-right: 5px;
+}
+
+.footer-left-section {
+  font-size: 15px;
+}
+
+.contact-us, .follow-us {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+/* Menu */
+.menu-table {
+  display: flex;
+  justify-content: center;
+}
+
+table, th, td {
+  border: 1px, solid, black;
+  border-collapse: collapse;
+  padding: 10px 20px;
+}
+
+caption {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+/* Login */
+
+.login-container {
+  border: 1px solid black;
+  width: 400px;
+  margin: 0 auto;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.extended-input {
+  width: 100%;
+  margin-bottom: 20px;
+  height: 50px;
+  padding: 10px;
+  font-size: 16px;
+}
+
+.sign-up-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.login-title {
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.label-name {
+  display: inline-block;
+  margin-bottom: 5px;
+  font-size: 18px;
+}
+
+.remember-me {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
